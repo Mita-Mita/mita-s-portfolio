@@ -56,6 +56,49 @@ h1 span{color:#6fe0cb}
 .site:hover{transform:translateY(-3px);background:var(--accent);color:#fff}
 .site em{flex:none;width:32px;height:32px;border-radius:10px;background:var(--bg2);color:var(--accent);display:grid;place-items:center;font:600 .85rem Poppins;text-transform:uppercase}
 .row{display:flex;gap:14px;align-items:center;margin-bottom:.9rem}
+  
+.project-card {
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.project-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.project-card small {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    margin: 8px 0;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 9px 18px;
+    background: #87211A;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.project-card a:hover {
+    background: #5e1712;
+}
+
 .row .ic{flex:none;width:46px;height:46px;border-radius:50%;background:var(--card);color:var(--accent);display:grid;place-items:center;box-shadow:var(--shadow);font-size:1.1rem}
 .close{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:18px;width:42px;height:42px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:1.3rem;cursor:pointer;box-shadow:var(--shadow);display:none}
 .panel.open .close{display:block}
@@ -88,6 +131,24 @@ h1 span{color:#6fe0cb}
 </section>
 
 
+
+<section class="panel" id="recent-work">
+  <button class="close">×</button>
+
+  <h2>Recent Works</h2>
+  <i></i>
+
+  <!-- Project 1 -->
+  <div class="card project-card">
+    <img src="images/dewan-academy.jpg" alt="Dewan Academy Website">
+    <small>WORDPRESS PROJECT</small>
+    <h3>Dewan Academy</h3>
+    <p>Educational website with course management and online admission facilities.</p>
+    <p><b>Technology:</b> WordPress, Elementor, Tutor LMS, WooCommerce</p>
+    <a href="https://dewanacademy.com/" target="_blank">Live Preview ↗</a>
+  </div>
+
+  <!-- Project 2 -->
 <div class="card project-card">
     <img src="images/react-project.jpg" alt="React Website">
 
@@ -109,6 +170,29 @@ h1 span{color:#6fe0cb}
        Source Code ↗
     </a>
 </div>
+
+  <!-- Project 3 -->
+  <div class="card project-card">
+    <img src="images/django-project.jpg" alt="Django Business Management">
+    <small>PYTHON DJANGO PROJECT</small>
+    <h3>Business Management System</h3>
+    <p>A business management application for managing employees and business operations.</p>
+    <p><b>Technology:</b> Python, Django, Database</p>
+    <a href="http://127.0.0.1:8000/" target="_blank">Live Preview ↗</a>
+  </div>
+
+  <!-- Project 4 -->
+  <div class="card project-card">
+    <img src="images/laravel-project.jpg" alt="Laravel Project">
+    <small>LARAVEL PROJECT</small>
+    <h3>Laravel Web Application</h3>
+    <p>Dynamic web application developed using Laravel and PHP.</p>
+    <p><b>Technology:</b> PHP, Laravel, MySQL</p>
+    <a href="http://127.0.0.1:8000/" target="_blank">Live Preview ↗</a>
+  </div>
+
+</section>
+
 
 
 
